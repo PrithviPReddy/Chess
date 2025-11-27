@@ -16,7 +16,7 @@ export const ChessBoard = ({
 }) => {
 
     const [from,setFrom] = useState<null | Square>(null);
-    const [to,setTo] = useState<null | Square>(null);
+    // const [to,setTo] = useState<null | Square>(null);
 
 
 
@@ -57,7 +57,6 @@ export const ChessBoard = ({
                         if(!from){
                             setFrom(square?.square ?? null);
                         } else{
-                            // setTo(square?.square ?? null);
                             socket.send(JSON.stringify({
                                 type:MOVE,
                                 payload:{
